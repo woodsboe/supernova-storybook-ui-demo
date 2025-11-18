@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "supernova-storybook-ui-demo",
   "private": true,
   "scripts": {
     "build": "turbo run build",
